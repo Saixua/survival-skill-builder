@@ -1,0 +1,354 @@
+[
+  {
+    "id": "dandelion",
+    "name": "Dandelion",
+    "scientific": "Taraxacum officinale",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/dandelion.jpg",
+    "characteristics": [
+      "Yellow composite flowers",
+      "Deeply toothed, basal leaves",
+      "Hollow, milky stems"
+    ],
+    "fact": "Every part of the dandelion is edible! The leaves are great in salads, and the roots can be roasted for a coffee substitute.",
+    "application": "Eat the young leaves raw. For a coffee substitute, roast the thick taproots over a fire until dark brown, then crush and brew them in hot water."
+  },
+  {
+    "id": "plantain",
+    "name": "Broadleaf Plantain",
+    "scientific": "Plantago major",
+    "type": "medicinal",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/plantain.jpg",
+    "characteristics": [
+      "Oval, ribbed leaves flat to ground",
+      "Stringy veins when leaf is broken",
+      "Tall, leafless flower stalks"
+    ],
+    "fact": "Often called nature's band-aid, a chewed plantain leaf poultice can rapidly soothe insect bites and minor cuts.",
+    "application": "Chew the leaf into a green paste and press it directly onto mosquito bites, bee stings, or minor cuts to draw out toxins, reduce swelling, and soothe pain."
+  },
+  {
+    "id": "yarrow",
+    "name": "Yarrow",
+    "scientific": "Achillea millefolium",
+    "type": "medicinal",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/yarrow.jpg",
+    "characteristics": [
+      "Feathery, fern-like leaves",
+      "Flat-topped clusters of tiny white flowers",
+      "Strong, sweet herbal scent"
+    ],
+    "fact": "Named after Achilles, yarrow is a powerful styptic (stops bleeding) and can be used on open wounds in an emergency.",
+    "application": "To stop bleeding, crush or chew the fresh leaves to release their juices, creating a \"poultice\". Pack this green paste directly into the wound and bind it tightly with a cloth."
+  },
+  {
+    "id": "nettle",
+    "name": "Stinging Nettle",
+    "scientific": "Urtica dioica",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/nettle.jpg",
+    "characteristics": [
+      "Opposite, heart-shaped, jagged leaves",
+      "Tiny hairs on stems and leaves",
+      "Greenish flower tassels"
+    ],
+    "fact": "Despite the sting, nettle is highly nutritious. Boiling or drying the plant destroys the stinging hairs, making it a superfood.",
+    "touchWarning": "DO NOT TOUCH. The tiny hairs on the leaves and stems act like hypodermic needles, injecting histamine and causing a painful, burning rash."
+  },
+  {
+    "id": "cattail",
+    "name": "Broadleaf Cattail",
+    "scientific": "Typha latifolia",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/cattail.jpg",
+    "characteristics": [
+      "Tall, stiff stalks in wetlands",
+      "Brown, cigar-shaped flower spikes",
+      "Long, flat, sword-like leaves"
+    ],
+    "fact": "Often called the supermarket of the swamp. The young shoots, pollen, and rhizomes are all edible.",
+    "application": "Peel back the outer layers of the base stalk to reveal the tender, white inner core, which can be eaten raw. The brown pollen can be shaken into a bag and used as flour."
+  },
+  {
+    "id": "acorn",
+    "name": "Oak / Acorn",
+    "scientific": "Quercus",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/acorn.jpg",
+    "characteristics": [
+      "Nut with a woody cupule cap",
+      "Found beneath Oak trees",
+      "Leaves usually have deep lobes"
+    ],
+    "fact": "Acorns are a massive calorie source, but they contain bitter tannins. You must leach them in boiling water before eating.",
+    "application": "Acorns contain bitter, nauseating tannins. Shell them, crush the nuts, and boil them in multiple changes of fresh water until the water stops turning brown."
+  },
+  {
+    "id": "pine",
+    "name": "Eastern White Pine",
+    "scientific": "Pinus strobus",
+    "type": "medicinal",
+    "regions": [
+      "North America",
+      "Global"
+    ],
+    "img": "./assets/pine.jpg",
+    "characteristics": [
+      "Needles in bundles of five",
+      "Long, slender cones",
+      "Resinous, sticky sap"
+    ],
+    "fact": "Pine needles can be steeped in hot water to make a tea with 5 times the Vitamin C of a lemon. The sap is a great antiseptic firestarter.",
+    "application": "Finely chop a handful of fresh green pine needles. Steep them in hot (but not boiling) water for 10-15 minutes to extract the Vitamin C without destroying it."
+  },
+  {
+    "id": "chickweed",
+    "name": "Common Chickweed",
+    "scientific": "Stellaria media",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/chickweed.jpg",
+    "characteristics": [
+      "Small, tender, sprawling stems",
+      "Tiny white flowers (5 deeply cleft petals)",
+      "Single line of hairs on the stem"
+    ],
+    "fact": "A highly nutritious green that thrives in cool, damp weather. Delicious raw in salads or cooked like spinach."
+  },
+  {
+    "id": "poison_ivy",
+    "name": "Poison Ivy",
+    "scientific": "Toxicodendron radicans",
+    "type": "poisonous",
+    "regions": [
+      "North America"
+    ],
+    "img": "./assets/poison_ivy.jpg",
+    "characteristics": [
+      "Leaves of three, let it be",
+      "Center leaflet has a longer stem",
+      "Leaves can be glossy or dull"
+    ],
+    "fact": "Contains urushiol oil, which causes severe contact dermatitis. Never burn it, as inhaling the smoke can be fatal.",
+    "touchWarning": "DO NOT TOUCH. Contact with the urushiol oil in this plant causes severe, blistering rashes upon contact with skin.",
+    "mnemonic": "Leaves of three, let it be. Hairy vine, no friend of mine."
+  },
+  {
+    "id": "pokeweed",
+    "name": "Pokeweed",
+    "scientific": "Phytolacca americana",
+    "type": "poisonous",
+    "regions": [
+      "North America"
+    ],
+    "img": "./assets/pokeweed.jpg",
+    "characteristics": [
+      "Thick, purplish/red stems",
+      "Large, alternate leaves",
+      "Drooping clusters of dark purple berries"
+    ],
+    "fact": "Highly toxic if eaten raw. While traditional foragers boil the very young shoots multiple times, any raw part can cause severe poisoning."
+  },
+  {
+    "id": "baneberry",
+    "name": "White Baneberry",
+    "scientific": "Actaea pachypoda",
+    "type": "poisonous",
+    "regions": [
+      "North America"
+    ],
+    "img": "./assets/baneberry.jpg",
+    "characteristics": [
+      "Striking white berries with a black dot (doll's eyes)",
+      "Thick, red berry stalks",
+      "Large, sharply toothed leaves"
+    ],
+    "fact": "The berries look unique and tempting, but the entire plant is highly toxic. Ingestion causes cardiac arrest and death."
+  },
+  {
+    "id": "wild_carrot",
+    "name": "Wild Carrot (Queen Anne's Lace)",
+    "scientific": "Daucus carota",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe"
+    ],
+    "img": "./assets/wild_carrot.jpg",
+    "characteristics": [
+      "Hairy, solid green stems",
+      "Umbrella-like cluster of white flowers",
+      "Often has one dark red/purple flower in the exact center"
+    ],
+    "fact": "The ancestor of the domestic carrot. The root is edible when young, but it is easily mistaken for the deadly Poison Hemlock.",
+    "lookalikeWarning": "Extremely commonly mistaken for Deadly Poison Hemlock. If the stem is hairless and has purple spots, DO NOT EAT IT.",
+    "mnemonic": "The Queen has hairy legs. (Queen Annes Lace has a hairy stem, Hemlock is smooth)."
+  },
+  {
+    "id": "poison_hemlock",
+    "name": "Poison Hemlock",
+    "scientific": "Conium maculatum",
+    "type": "poisonous",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/poison_hemlock.jpg",
+    "characteristics": [
+      "Smooth, hairless hollow stems with purple spots",
+      "Finely divided, fern-like leaves",
+      "Musty, unpleasant odor"
+    ],
+    "fact": "One of the deadliest plants in the world. It looks very similar to Wild Carrot, causing deadly mix-ups.",
+    "lookalikeWarning": "Easily mistaken for Wild Carrot. Remember: Hemlock has a smooth stem with purple spots. Carrot has a hairy green stem.",
+    "mnemonic": "Purple spots on a smooth stem, your life is at an end."
+  },
+  {
+    "id": "wild_garlic",
+    "name": "Wild Onion / Garlic",
+    "scientific": "Allium",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/wild_garlic.jpg",
+    "characteristics": [
+      "Hollow, grass-like tubular leaves",
+      "Strong onion/garlic odor when crushed",
+      "Small underground bulb"
+    ],
+    "fact": "A great rule of survival foraging: If it looks like an onion AND smells like an onion, you can eat it.",
+    "lookalikeWarning": "Mistaken for Death Camas. The ONLY sure way to tell them apart is the strong onion/garlic smell. If it lacks the smell, it is poison.",
+    "mnemonic": "Smells like a stinker, you have got a dinner winner. No smell, farewell."
+  },
+  {
+    "id": "death_camas",
+    "name": "Death Camas",
+    "scientific": "Toxicoscordion venenosum",
+    "type": "poisonous",
+    "regions": [
+      "North America"
+    ],
+    "img": "./assets/death_camas.jpg",
+    "characteristics": [
+      "Grass-like leaves growing from a bulb",
+      "NO onion/garlic smell",
+      "Clusters of small, star-shaped white flowers"
+    ],
+    "fact": "All parts of the plant are highly toxic, containing zygacine. Ingestion causes drooling, weakness, and respiratory failure.",
+    "lookalikeWarning": "Looks nearly identical to Wild Onion before flowering. If it does not smell strongly of onion/garlic, DO NOT EAT IT.",
+    "mnemonic": "Looks like an onion, smells like grass, it will put you in the grass."
+  },
+  {
+    "id": "true_morel",
+    "name": "True Morel Mushroom",
+    "scientific": "Morchella",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "img": "./assets/true_morel.jpg",
+    "characteristics": [
+      "Cap looks like a deeply pitted honeycomb",
+      "Cap is attached directly to the stem",
+      "Completely hollow inside when sliced vertically"
+    ],
+    "fact": "A highly prized gourmet mushroom. They must always be cooked before eating to destroy mild natural toxins.",
+    "lookalikeWarning": "Mistaken for False Morels. True morels are completely HOLLOW inside when cut in half, from tip to base.",
+    "mnemonic": "If it is hollow through and through, it is a morel for you."
+  },
+  {
+    "id": "false_morel",
+    "name": "False Morel",
+    "scientific": "Gyromitra esculenta",
+    "type": "poisonous",
+    "regions": [
+      "North America",
+      "Europe"
+    ],
+    "img": "./assets/false_morel.jpg",
+    "characteristics": [
+      "Cap looks brain-like, wavy, and lobed (not pitted)",
+      "Cap hangs free from the stem like a skirt",
+      "Solid or chambered (stuffed with cottony tissue) inside"
+    ],
+    "fact": "Contains gyromitrin, a deadly toxin that metabolizes into rocket fuel (monomethylhydrazine) in the human body.",
+    "lookalikeWarning": "Mistaken for True Morels. False morels look like a brain rather than a honeycomb, and are NOT completely hollow inside.",
+    "mnemonic": "If it is stuffed with cotton or meat, it is a poison you should not eat."
+  },
+  {
+    "id": "wild_grape",
+    "name": "Wild Grape",
+    "scientific": "Vitis",
+    "type": "edible",
+    "regions": [
+      "North America",
+      "Global"
+    ],
+    "img": "./assets/wild_grape.jpg",
+    "characteristics": [
+      "Vine with large, toothed, heart-shaped leaves",
+      "Uses tendrils to climb",
+      "Seeds inside the fruit are pear-shaped"
+    ],
+    "fact": "Wild grapes are smaller and tarter than store-bought grapes but are an excellent survival food source.",
+    "lookalikeWarning": "Mistaken for Canada Moonseed. Wild Grapes have climbing tendrils and round/pear-shaped seeds."
+  },
+  {
+    "id": "canada_moonseed",
+    "name": "Canada Moonseed",
+    "scientific": "Menispermum canadense",
+    "type": "poisonous",
+    "regions": [
+      "North America"
+    ],
+    "img": "./assets/canada_moonseed.jpg",
+    "characteristics": [
+      "Vine with large leaves",
+      "NO climbing tendrils (twines around supports)",
+      "Single, flat seed shaped like a crescent moon"
+    ],
+    "fact": "The fruit looks exactly like a wild grape, but ingestion is fatal. The plant contains the toxic alkaloid dauricine.",
+    "lookalikeWarning": "Mistaken for Wild Grapes. Moonseed lacks climbing tendrils and has a single, flat, crescent-moon-shaped seed.",
+    "mnemonic": "Crescent seed, you will bleed. Round/pear seed, you can feed."
+  }
+]
